@@ -16,7 +16,7 @@
       "PTR of the address is the hostname",
       "server answers on the declared ports only"
     ],
-    "cadence": "monthly"
+    "cadence": "quarterly"
   },
   "verify": {
     "forward": "dig +short A paulfleury.network",

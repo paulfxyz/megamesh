@@ -1,8 +1,13 @@
 # Changelog
 
+## Documentation and data fixes — 2026-12-16 (no release)
+
+- The README's status paragraph claimed the reference server was "the state of" the current release; it now says what is true: the server runs the v1.2.0 installer it was set up with and is kept current by its weekly upgrade, and later installer changes were tested elsewhere. A "Last verified" and a "System" row were added to the paulfleury.network table.
+- `egress.json` `last_verified.cadence` is now `quarterly` (it said monthly): the declaration is rechecked every three months, one week after this fix as a follow-up, and well inside the 12-month freshness rule.
+
 ## 1.6.1 — 2026-12-16
 
-- `egress.json` gains a `last_verified` block (date, what was checked, monthly cadence). It is refreshed every month after the A/AAAA records, the PTR and the server's open ports have been rechecked, which also resets the file's 12-month freshness window. The format change is additive.
+- `egress.json` gains a `last_verified` block (date, what was checked, monthly cadence). It is refreshed every quarter after the A/AAAA records, the PTR and the server's open ports have been rechecked, which also resets the file's 12-month freshness window. The format change is additive.
 
 ## Site update — 2026-11-24
 
