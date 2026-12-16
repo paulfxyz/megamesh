@@ -9,6 +9,15 @@
   "ipv6": [],
   "since": "2026-10-18T17:00:00+01:00",
   "since_note": "Official from Sunday 18 October 2026, 17:00 Europe/Lisbon (16:00 UTC). The address was leased to someone else before that; nothing it did before this timestamp is attributable to the owner.",
+  "last_verified": {
+    "date": "2026-12-16",
+    "checks": [
+      "A and AAAA records match ipv4/ipv6",
+      "PTR of the address is the hostname",
+      "server answers on the declared ports only"
+    ],
+    "cadence": "monthly"
+  },
   "verify": {
     "forward": "dig +short A paulfleury.network",
     "reverse": "dig +short -x 151.243.225.214",

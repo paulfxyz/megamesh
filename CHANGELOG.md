@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1 — 2026-12-16
+
+- `egress.json` gains a `last_verified` block (date, what was checked, monthly cadence). It is refreshed every month after the A/AAAA records, the PTR and the server's open ports have been rechecked, which also resets the file's 12-month freshness window. The format change is additive.
+
 ## Site update — 2026-11-24
 
 - **Tested systems, stated consistently.** The landing page and the deployer now say what the README and the installer already said: CentOS Stream 9, Ubuntu 24.04, Rocky Linux 9.5 and Debian 12 are all verified end to end (Rocky and Debian on 2026-10-19). Only AlmaLinux 9 remains untested. The deployer's server check now treats Rocky 9 and Debian 12 as verified instead of best-effort, matching `megamesh.sh`. Four strings updated and reviewed in all 49 languages. No change to the installer or the release.
