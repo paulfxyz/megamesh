@@ -1,6 +1,6 @@
 # Upkeep routine - the reference server
 
-How the reference server (`paulfleury.network`) and its public records are kept accurate. It runs once on request, then every quarter (23 March, 23 June, 23 September, 23 December) and any time the address or the box changes. A run only writes facts it observed during that run.
+How the reference server (`paulfleury.network`) and its public records are kept accurate. It runs once on request, then every quarter (15 March, 15 June, 15 September, 15 December, the last month of each quarter) and any time the address or the box changes. A run only writes facts it observed during that run.
 
 ## Stop conditions
 
