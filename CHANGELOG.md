@@ -3,6 +3,7 @@
 ## Documentation and data fixes — 2026-12-16 (no release)
 
 - The README's status paragraph claimed the reference server was "the state of" the current release; it now says what is true: the server runs the v1.2.0 installer it was set up with and is kept current by its weekly upgrade, and later installer changes were tested elsewhere. A "Last verified" and a "System" row were added to the paulfleury.network table.
+- `egress.json` `last_verified` now carries the exact time of the check (`at` in UTC, `at_local` with `timezone` Europe/Lisbon), not only the date: 2026-12-16T22:18:40Z, taken when DNS (A, AAAA, PTR) and the server audit were re-run. The 2026-12-16 entries above are rechecked in the same run.
 - `egress.json` `last_verified.cadence` is now `quarterly` (it said monthly): the declaration is rechecked every three months, one week after this fix as a follow-up, and well inside the 12-month freshness rule.
 
 ## 1.6.1 — 2026-12-16

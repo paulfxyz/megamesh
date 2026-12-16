@@ -25,7 +25,7 @@ Stop and ask the owner, changing nothing public, if any of these is true:
 
 ## 3. Update the data
 
-1. `egress.json`: set `last_verified.date` to today and keep `cadence` at `quarterly`. Leave `since` alone. The file must change at least every 12 months (policy), so this edit is the freshness renewal.
+1. `egress.json`: set `last_verified.date` to today and `last_verified.at` / `at_local` to the UTC and Lisbon time the DNS and audit observations were taken (ISO 8601, to the second), and keep `cadence` at `quarterly`. Leave `since` alone. The file must change at least every 12 months (policy), so this edit is the freshness renewal.
 2. `README.md`: the paulfleury.network table rows "Last verified" and "System" (kernel, OS), and the status paragraph. Do not claim the box runs the latest installer unless it does; it runs the installer it was set up with.
 3. `CHANGELOG.md`: a dated entry, and a release only if code changed.
 4. Commit as the owner with the Perplexity co-author trailer; push.

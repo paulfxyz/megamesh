@@ -172,12 +172,12 @@ Topgrade is installed from its GitHub release as a static binary, **pinned by ve
 | Reverse DNS | `151.243.225.214` → `paulfleury.network` (forward-confirmed) |
 | Official since | **Sunday 18 October 2026, 17:00 Europe/Lisbon** (16:00 UTC) |
 | Machine-readable | [`egress.json`](egress.json) |
-| Last verified | **16 December 2026**: A and AAAA records, reverse DNS and open ports (rechecked quarterly) |
+| Last verified | **16 December 2026, 22:18 UTC** (`last_verified.at`): A and AAAA records, reverse DNS and open ports (rechecked quarterly) |
 | System | CentOS Stream 9, kernel 5.14.0-775, no pending updates; installed 2026-10-18 with the v1.2.0 installer |
 
 **Why publish it at all.** Beyond convenience, a declared exit address is a defence. Calumny, fake news, a "someone broke into our web app" accusation — every action on the internet leaves an address in a log somewhere. By declaring mine in public, with a start date, in a repository whose history cannot be quietly rewritten, I give myself leverage: any trace that comes from another address is, by my own prior declaration, not me on my VPN. It is not proof of innocence on its own — a declaration cannot be — but it is a public, dated, verifiable statement made before anyone had a reason to doubt it, and that is a much better position than explaining after the fact. **It also defeats fake logs.** A log can be forged, but the network keeps its own: my host, my ISP and the datacenters and carriers in between each hold independent connection records. If someone produces a log that puts my address in an attack, an upload or a post, those operators can be asked, through the proper legal channel and within their retention period, whether my address ever connected to that machine on that date. So everything I do through my own public address, I do openly and safely: a fabricated entry would have to agree with the records of every host, datacenter and ISP involved at the same moment, and it cannot. Retention is finite and none of this replaces a lawyer, which is why the dated declaration matters.
 
-`egress.json` carries a `last_verified` date, refreshed quarterly after the address, its reverse DNS and the server's open ports have been rechecked; the policy field says to drop an entry that has not been touched for 12 months, so the regular touch is what keeps the declaration alive.
+`egress.json` carries a `last_verified` date and exact time (`at`, UTC), refreshed quarterly after the address, its reverse DNS and the server's open ports have been rechecked; the policy field says to drop an entry that has not been touched for 12 months, so the regular touch is what keeps the declaration alive.
 
 Anyone can do the same with their own Megamesh box; the `egress.json` format is there to be copied.
 
